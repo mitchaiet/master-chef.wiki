@@ -1,0 +1,1 @@
+Documents [master-chef](https://github.com/mitchaiet/master-chef) at commit [`9f915af`](https://github.com/mitchaiet/master-chef/tree/9f915afc73dec627983fa9e56df9c8cecc03545d) (v1.0.3). Unofficial project, not affiliated with Microsoft, Bungie, Gearbox or Apple. Original code is MIT licensed; game content is not included.
